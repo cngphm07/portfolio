@@ -82,6 +82,11 @@ const PORTFOLIO_DATA = {
   ],
   "Architecture Film": [
     {
+      "id": "1A-jspnpn-3pKJSUmQC3IL2Uy17Ana55R",
+      "title": "261225 MIDWORKS EveryHalfCoffee v002 revised02",
+      "thumb": "https://drive.google.com/thumbnail?id=1A-jspnpn-3pKJSUmQC3IL2Uy17Ana55R&sz=w400"
+    },
+    {
       "id": "1wQRclN9VnN7qJD4Pt7B9ylI8jqU6-tyo",
       "title": "717 VillaBinhChanh v005",
       "thumb": "https://drive.google.com/thumbnail?id=1wQRclN9VnN7qJD4Pt7B9ylI8jqU6-tyo&sz=w400"
